@@ -1,0 +1,283 @@
+/* Adicionar aqui toda a estilização criada para sua aplicação. */
+* {
+
+    margin: 0;
+    padding: 0;
+}
+
+.header {
+
+    background-color: black;
+    border-bottom: 2px rgb(55, 206, 248) solid;
+    padding: 22px;
+}
+
+.banner {
+
+    background-image: url(/public/assets/imgs/bg-jelly-fish-para-home.png);
+    height: 400px;
+}
+
+.container {
+
+    display: flex;
+    justify-content: space-around;
+    height: 20px;
+    color: rgb(24, 199, 187);
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 0.75rem;
+
+
+}
+
+.titulo {
+    display: flex;
+    justify-content: center;
+    color: rgb(24, 199, 187);
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 1.2rem;
+    margin: -3px;
+
+}
+
+
+.navbar {
+
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    gap: 25px;
+    list-style: none;
+    color: rgb(255, 201, 135);
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+
+}
+
+.navbar li a {
+    color: rgb(255, 201, 135);
+    text-decoration: none;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+
+}
+
+.navbar li.agora a {
+
+    font-weight: bold;
+
+}
+
+
+.banner .container p {
+
+    text-align: left;
+    margin-right: 200px;
+    margin-top: 150px;
+    color: aliceblue;
+    font-size: 1.5rem;
+    padding: 5px;
+    padding-bottom: 5px;
+    margin-bottom: 30px;
+}
+
+.banner .container span {
+    display: inline;
+    font-weight: bold;
+    color: aliceblue;
+    font-size: 1.5rem;
+}
+
+.banner .container span:first-of-type::after {
+    content: " ";
+}
+
+.banner .container span:last-of-type {
+    display: block;
+}
+
+
+.banner .container p {
+    text-align: left;
+    margin-right: 200px;
+    margin-top: 150px;
+    color: aliceblue;
+    font-size: 1.5rem;
+
+}
+
+.social {
+
+    background-color: rgb(226, 226, 227);
+    height: 300px;
+
+}
+
+.social .container .boxes {
+    display: flex;
+    justify-content: space-around;
+    flex-direction: row;
+    align-items: center;
+    text-align: center;
+    margin-top: 100px;
+
+}
+
+.social .container .box h4 {
+    display: flex;
+    justify-content: space-around;
+    color: #e91e63;
+    font-size: 1rem;
+    margin-top: 10px;
+    margin-bottom: 10px;
+
+
+
+}
+
+.social .container p {
+    display: flex;
+    flex-direction: column-reverse;
+    justify-content: center;
+    align-items: center;
+    font-size: 20px;
+    color: black;
+    padding: 1rem;
+    margin-right: 100px;
+    margin-left: 100px;
+}
+
+.social .box img {
+    width: 100;
+    margin-top: 100px;
+}
+
+.boxes {
+    display: flex;
+    justify-content: space-evenly;
+
+}
+
+.footer {
+    background-color: rgb(28, 208, 211);
+    height: 90px;
+}
+
+.footer .container {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    font-size: 1rem;
+    padding-top: 30px;
+    text-align: center;
+    color: aliceblue;
+}
+
+
+
+
+
+.login .container {
+    background-image: url(/public/assets/imgs/bg-jelly-fish-para-home.png);
+    height: 600px;
+    background-size: cover;
+}
+
+.card-login {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 100px;
+    width: 40%;
+    height: 50%;
+    margin-top: 150px;
+    border-radius: 25px;
+    background-color: rgb(225, 225, 225);
+    
+}
+
+.card-login h2 {
+ display: flex;
+ justify-content: center;
+ font-family: Sans-Serif, Georgia, Times, 'Times New Roman', serif;
+ color: #dc7789;
+ font-size: 40px;
+ margin-top: 10px;
+ margin-bottom: 5px;
+
+}
+
+.formulario .campo{
+    color: #dc7789;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    font-size: 14px;
+    margin-left: 50px;
+    margin-top: 10px;
+
+}
+
+.campo input{
+    border: rgb(28, 199, 199) solid 2px;
+    border-radius: 6px;
+    width: 500px;
+    height: 40px;
+    margin-bottom: 10px;
+    display: flex;
+    text-align: center;
+}
+
+ .formulario .botao{
+    margin-left: 240px;
+    margin-right: 240px;
+    margin-top: 20px;
+    border: none;
+    background-color: #e91e63;
+    border-radius: 6px;
+    width: 20%;
+    height: 15%;
+    font-weight: bold;
+    font-family: Sans-Serif, Georgia, Times, 'Times New Roman', serif;
+    color: aliceblue;
+    font-size: 18px;
+ }
+
+ .card-cadastro{
+    margin-top: 20px;
+    background-color: rgb(236, 233, 233);
+    width: 620px;
+    height: 520px;
+    border-radius: 6px;
+
+ }
+
+ .card-cadastro h2{
+    display: flex;
+    justify-content: center;
+    margin-right: 20px;
+    font-family: Sans-Serif, Georgia, Times, 'Times New Roman', serif;
+    color: #dc7789;
+    font-size: 26px;
+    margin-top: 10px;
+    margin-bottom: 5px;
+ }
+
+ .card-cadastro .formulario{
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    margin-right: 90px;
+    
+ }
+ .card-cadastro .botao{
+    background-color: #e91e63;
+    border-radius: 6px;
+    width: 100px;
+    height: 40px;
+    align-items: center;
+    margin-top: 10px;
+ }
+
+ 
+ 
+
+ 
